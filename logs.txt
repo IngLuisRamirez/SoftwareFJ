@@ -1,0 +1,10 @@
+[2026-04-24 10:58:39.339986] Prueba 1 exitosa
+[2026-04-24 10:58:39.341087] Prueba 2 error: El nombre no puede estar vacío
+[2026-04-24 10:58:39.342257] Prueba 3 error: Correo inválido
+[2026-04-24 10:58:39.343593] Prueba 4 exitosa
+[2026-04-24 10:58:39.344679] Prueba 5 error: La duración debe ser mayor a 0
+[2026-04-24 10:58:39.346417] Prueba 6 exitosa
+[2026-04-24 10:58:39.348034] Prueba 7 exitosa
+[2026-04-24 10:58:39.349026] Prueba 8 exitosa
+[2026-04-24 10:58:39.349994] Prueba 9 error: division by zero
+[2026-04-24 10:58:39.352071] Prueba 10 exitosa
